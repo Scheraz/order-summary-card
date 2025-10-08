@@ -1,0 +1,122 @@
+@import url(https://fonts.googleapis.com/css?family=Red+Hat+Display:300,regular,500,600,700,800,900,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Red Hat Display', sans-serif;
+}
+
+body {
+  background: #e0e8ff;
+  background-image: url('./images/pattern-background-desktop.svg');
+  background-repeat: no-repeat;
+  background-position: top center;
+  background-size: contain;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background-color: white;
+  border-radius: 9px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 450px;
+  overflow: hidden; /* keeps image inside rounded corners */
+  text-align: center;
+}
+
+.header p {
+  color: #6b6b6b;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.header img {
+  display: block;
+  width: 100%;
+  margin-bottom: 2rem;
+}
+
+.header h2 {
+  font-weight: 900;
+  margin-bottom: 1rem;
+}
+
+.song-content {
+  background-color: #e8eeff;
+  width: 70%;
+  border-radius: 8px;
+  display: flex;
+  gap: 1rem;
+  margin: 0 auto;
+  padding: 1rem;
+  width: 90%;
+  align-items: center;
+}
+
+.ico-container i {
+  background-color: #becfff;
+  padding: 14px;
+  border-radius: 50%;
+  color: #5468a0;
+}
+
+.price {
+  color: #707070;
+}
+
+.change-btn {
+  margin-left: auto; /* pushes it to the far right */
+  text-decoration: none;
+  font-weight: 700;
+  transition: all 0.6s ease;
+}
+.change-btn:hover {
+  text-decoration: underline;
+}
+
+.primary-btn {
+  width: calc(100% - 3rem);
+  margin: 1.5rem;
+  padding: 1rem;
+  background-color: #3829e0;
+  box-shadow: 2px 6px 10px rgba(131, 120, 255, 0.596);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+  background-color: rgb(131, 120, 255);
+}
+
+.cancel-btn {
+  margin-bottom: 2rem;
+  display: inline-block;
+  font-weight: 800;
+  color: #6b6b6b;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.cancel-btn:hover {
+  margin-bottom: 2rem;
+  font-weight: 800;
+  color: black;
+}
+
+.change-btn {
+  color: #3829e0;
+  text-decoration: none;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.change-btn:hover {
+  text-decoration: underline;
+}
